@@ -1,0 +1,109 @@
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  border-top: 5px solid transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.14);
+}
+
+.available {
+  border-top-color: #16a34a;
+}
+
+.unavailable {
+  border-top-color: #94a3b8;
+  opacity: 0.9;
+}
+
+.statusBadge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.availableText {
+  color: #16a34a;
+}
+
+.unavailableText {
+  color: #64748b;
+}
+
+.name {
+  font-size: 1.25rem;
+  color: #0f172a;
+}
+
+.role {
+  color: #475569;
+  font-size: 0.92rem;
+  margin-bottom: 0.25rem;
+}
+
+.email {
+  color: #64748b;
+  font-size: 0.82rem;
+  margin-bottom: 0.6rem;
+}
+
+.track {
+  background-color: #e2e8f0;
+  height: 8px;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 8px 0 4px;
+}
+
+.bar {
+  background-color: #2563eb;
+  height: 100%;
+  border-radius: 999px;
+}
+
+.levelText {
+  font-size: 0.8rem;
+  color: #475569;
+  margin-bottom: 0.6rem;
+}
+
+.childrenBox {
+  background-color: #fef3c7;
+  color: #92400e;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.button {
+  margin-top: auto;
+  width: 100%;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.button:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+.button:disabled {
+  background-color: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+}
